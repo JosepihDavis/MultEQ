@@ -965,6 +965,13 @@
     "category": "Any%",
     "link": "http://www.speedrun.com/skyrim#Any"
   },
+  "Two Worlds": {
+    "title": "Two Worlds",
+    "runner": "Shaddex",
+    "estimate": "0:02:00",
+    "category": "Any% Glitched",
+    "link": "http://www.speedrun.com/Two_Worlds#Any1"
+  },
   "Fallout 3": {
     "title": "Fallout 3",
     "runner": "progamingwithed",
@@ -1187,7 +1194,7 @@
     "runner": "mitchflowerpower, Andy, xsvArea51, Iateyourpie, GameJ06, usedpizza, Kronicsauce, grandpoobear",
     "estimate": "1:00:00",
     "category": "Blind Custom Team Relay Race",
-    "link": "http://www.speedrun.com/Super_Mario_Maker"
+   	"link": "http://www.speedrun.com/Super_Mario_Maker"
   },
   "Pepsiman": {
     "title": "Pepsiman",
@@ -1196,19 +1203,26 @@
     "category": "Any%",
     "link": "http://www.speedrun.com/Pepsiman#Any"
   },
-  "Setup Block 6": {
-    "title": "Setup Block 6",
-    "runner": "Tech Crew",
-    "estimate": "0:50:00",
-    "category": null,
-    "link": null
-  },
   "The Legend of Zelda: Ocarina of Time": {
     "title": "The Legend of Zelda: Ocarina of Time",
     "runner": "dannyb21892",
     "estimate": "3:45:00",
     "category": "Glitchless Any%",
     "link": "http://www.speedrun.com/oot#Glitchless1"
+  },
+  "The Legend of Zelda: Ocarina of Time Glitch Exhibition": {
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "runner": "Piticarus",
+    "estimate": "0:30:00",
+    "category": "Glitch Exhibition",
+    "link": "http://www.speedrun.com/oot#Glitchless1"
+  },
+  "Setup Block 6": {
+    "title": "Setup Block 6",
+    "runner": "Tech Crew",
+    "estimate": "0:50:00",
+    "category": null,
+    "link": null
   },
   "Pikmin": {
     "title": "Pikmin",
@@ -1279,6 +1293,24 @@
     "estimate": "1:00:00",
     "category": "various"
   },
+  "Super Mario Land 2": {
+    "title": "TASBot plays Super Mario Land 2",
+    "runner": "dwangoAC, link_7777",
+    "estimate": "0:10:00",
+    "category": "Memory Tour/Glitchfest"
+  },
+  "VVVVVV": {
+    "title": "TASBot plays VVVVVV",
+    "runner": "dwangoAC, Masterjun",
+    "estimate": "0:17:33",
+    "category": "20 Trinkets, No Death"
+  },
+  "Super Mario Bros.": {
+    "title": "TASBot plays Super Mario Bros. 1, 2 + 3",
+    "runner": "dwangoAC, agwawaf",
+    "estimate": "0:08:49",
+    "category": "One Controller Three Games"
+  },
   "Final Fantasy VI": {
     "title": "Final Fantasy VI",
     "runner": "bichphuongballz",
@@ -1299,5 +1331,19 @@
     "estimate": "3:00:00",
     "category": "Any%",
     "link": "http://www.speedrun.com/smrpg"
+  },
+  "Super Mario 64": {
+    "title": "Super Mario 64 70 Star Encore",
+    "runner": "Cheese05, Puncayshun, Biinny, Simply",
+    "estimate": "1:00:00",
+    "category": "70 Star",
+    "link": "http://www.speedrun.com/sm64#70_Star"
+  },
+  "Finale!": {
+    "title": "Finale!",
+    "runner": "Everyone!",
+    "estimate": "1:00:00",
+    "category": "Still Awake%",
+    "link": ""
   }
 }

@@ -776,13 +776,6 @@
     "category": "No OoB — PC",
     "link": "https://www.speedrun.com/prey2017#No_OoB"
   },
-  "SETUP BLOCK 5": {
-    "title": "SETUP BLOCK 5",
-    "runner": "Tech Crew",
-    "estimate": "0:35:00",
-    "category": "Tech Stuff —",
-    "link": "http://www.gamesdonequick.com"
-  },
   "Super Mario Bros.": {
     "title": "Super Mario Bros.",
     "runner": "SuperSonic71087, RetroBob_, Kosmic, RoyLGamer",
@@ -810,6 +803,13 @@
     "estimate": "1:37:00",
     "category": "32 Tracks, 200cc, Items — Switch",
     "link": "https://www.speedrun.com/mk8dx#32_Tracks"
+  },
+  "Half-Life": {
+    "title": "Half-Life",
+    "runner": "ProtoAus",
+    "estimate": "0:35:00",
+    "category": "Any% — PC",
+    "link": "https://www.speedrun.com/hl1#WON"
   },
   "Wave Race: Blue Storm": {
     "title": "Wave Race: Blue Storm",
@@ -937,12 +937,12 @@
     "category": "Any% — Wii U",
     "link": "https://www.speedrun.com/twwhd"
   },
-  "SETUP BLOCK 6": {
-    "title": "SETUP BLOCK 6",
-    "runner": "Tech Crew",
+  "TASBot Plays Celeste": {
+    "title": "TASBot Plays Celeste",
+    "runner": "dwangoAC",
     "estimate": "0:37:00",
-    "category": "Tech Stuff —",
-    "link": "http://www.gamesdonequick.com"
+    "category": "Any% TAS by DevilSquirrel, KDT, and Kilaye — PC",
+    "link": "https://www.speedrun.com/Celeste"
   },
   "TASBot plays F-Zero GX by talented authors": {
     "title": "TASBot plays F-Zero GX by talented authors",
@@ -1063,12 +1063,12 @@
     "category": "Bingo — N64",
     "link": "https://www.speedrun.com/oot"
   },
-  "SETUP BLOCK 7": {
-    "title": "SETUP BLOCK 7",
-    "runner": "Tech Crew",
+  "Super Mario Odyssey": {
+    "title": "Super Mario Odyssey",
+    "runner": "NicroVeda",
     "estimate": "1:07:00",
-    "category": "We're getting close to the end —",
-    "link": "http://www.gamesdonequick.com"
+    "category": "Any% — Switch",
+    "link": "https://www.speedrun.com/smo#Any"
   },
   "Final Fantasy VI": {
     "title": "Final Fantasy VI",
